@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Selected Projects and Contact Form for Tousif Ahmed." />
+  <title>Projects &amp; Contact — Tousif Ahmed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Tousif Ahmed Home">
+        <span class="brand-mark" aria-hidden="true">TA</span>
+        <span class="brand-text">
+          <strong>Tousif Ahmed</strong>
+          <small>Software Engineer</small>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-Data</a></li>
+          <li><a href="contact.html" class="nav-link active">Projects &amp; Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="btn-icon" aria-label="Switch color theme" title="Toggle light or dark mode">
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main">
+    <section aria-labelledby="projects-heading">
+      <div class="page-toolbar">
+        <div>
+          <p class="eyebrow">Portfolio Showcase</p>
+          <h1 id="projects-heading" class="page-title">Selected Projects</h1>
+        </div>
+        <div class="skill-filter" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-pill active" data-project-cat="all">All</button>
+          <button type="button" class="filter-pill" data-project-cat="web">Web Apps</button>
+          <button type="button" class="filter-pill" data-project-cat="ui">UI Systems</button>
+          <button type="button" class="filter-pill" data-project-cat="python">Python &amp; Tools</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="project-grid">
+        <article class="project-card" data-project-cat="web">
+          <span class="card-tag">Web App</span>
+          <h3>Multi-Page Resume &amp; Bio-Data Portal</h3>
+          <p>Responsive 4-page dossier using semantic HTML5, print-optimized CSS3, and interactive jQuery filtering.</p>
+          <button
+            type="button"
+            class="btn btn-secondary btn-open-modal"
+            data-title="Multi-Page Resume & Bio-Data Portal"
+            data-stack="HTML5, CSS3 Grid, jQuery 3.7, GitHub Pages"
+            data-details="Engineered a fully semantic multi-page website featuring an interactive CV, searchable Bio-Data tables, dark/light theme persistence, and A4 print formatting hosted in the cloud.">
+            Inspect Details
+          </button>
+        </article>
+
+        <article class="project-card" data-project-cat="python">
+          <span class="card-tag">Python &amp; Tools</span>
+          <h3>Lexical &amp; Static Code Analyzer</h3>
+          <p>Tokenizer and structural code inspector built in Python with a browser-based visualization dashboard.</p>
+          <button
+            type="button"
+            class="btn btn-secondary btn-open-modal"
+            data-title="Lexical & Static Code Analyzer"
+            data-stack="Python 3, JavaScript, REST API, HTML5"
+            data-details="Implements custom lexical scanning, AST-level project metrics, and interactive token classification tables in the browser.">
+            Inspect Details
+          </button>
+        </article>
+
+        <article class="project-card" data-project-cat="ui">
+          <span class="card-tag">UI Systems</span>
+          <h3>Accessible Component Kit</h3>
+          <p>WCAG-compliant accordion, modal dialog, and form validation kit built on progressive enhancement.</p>
+          <button
+            type="button"
+            class="btn btn-secondary btn-open-modal"
+            data-title="Accessible Component Kit"
+            data-stack="Semantic HTML, CSS Custom Properties, jQuery"
+            data-details="Focuses on keyboard operability, ARIA attributes, high-contrast color tokens, and zero-dependency print fallbacks.">
+            Inspect Details
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 id="contact-heading">Send an Inquiry</h2>
+          <p>
+            Looking to collaborate on a web engineering role, internship, or freelance project?
+            Fill out the form and the jQuery validator will verify your details immediately.
+          </p>
+          <dl class="quick-facts">
+            <div>
+              <dt>Direct Email</dt>
+              <dd><a href="mailto:tousif.ahmed.dev@example.com">tousif.ahmed.dev@example.com</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Indiranagar, Bengaluru, India</dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/tousif1706" target="_blank" rel="noopener noreferrer">github.com/tousif1706</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <fieldset>
+            <legend>Contact Details &amp; Message</legend>
+
+            <div class="form-row">
+              <label for="sender-name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="sender-name" name="name" required minlength="2" placeholder="e.g., Priya Nair" />
+              <span class="field-error" id="err-name" role="alert"></span>
+            </div>
+
+            <div class="form-row two-col-form">
+              <div>
+                <label for="sender-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="sender-email" name="email" required placeholder="you@example.com" />
+                <span class="field-error" id="err-email" role="alert"></span>
+              </div>
+              <div>
+                <label for="sender-phone">Phone (Optional)</label>
+                <input type="tel" id="sender-phone" name="phone" placeholder="+91 98450 00000" />
+                <span class="field-error" id="err-phone" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="inquiry-topic">Subject / Purpose</label>
+              <select id="inquiry-topic" name="topic">
+                <option value="hiring">Job / Internship Opportunity</option>
+                <option value="project">Freelance Web Project</option>
+                <option value="collab">Open-Source Collaboration</option>
+                <option value="other">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="label-split">
+                <label for="sender-message">Message <span aria-hidden="true">*</span></label>
+                <small id="char-count" class="char-counter">0 / 500</small>
+              </div>
+              <textarea id="sender-message" name="message" rows="4" maxlength="500" required placeholder="Tell me about the role or project..."></textarea>
+              <span class="field-error" id="err-message" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn btn-ghost">Reset</button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Project Title</h3>
+        <button type="button" id="modal-close" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="modal-stack" id="modal-stack"></p>
+      <p class="modal-body" id="modal-details"></p>
+      <div class="modal-footer">
+        <button type="button" id="modal-ok" class="btn btn-primary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Tousif Ahmed. Built with HTML5, CSS3, jQuery &amp; JavaScript.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
